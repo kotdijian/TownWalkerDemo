@@ -7,6 +7,8 @@ Self-build 3D map demo with PLATEAU and other 3D city model
 
 [散策画面を開く](https://kotdijian.github.io/TownWalkerDemo/)
 
+[GISデータの一覧・ダウンロード・利用条件](Data/README.md)
+
 ### 起動と操作
 
 WebGL対応ブラウザで公開ページまたはダウンロードした `index.html` を開きます。ビルドは不要です。ローカルサーバーで試す場合は、このフォルダーで `python -m http.server 8000` を実行し、`http://localhost:8000/` を開きます。
